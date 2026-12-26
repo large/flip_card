@@ -39,6 +39,7 @@ dependencies:
 
   #Test for artifacts
   flutter_spinner_item_selector: ^1.0.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
